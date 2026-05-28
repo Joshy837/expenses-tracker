@@ -1,0 +1,18 @@
+# Build output
+dist/
+.vite/
+
+# Dependencies
+node_modules/
+
+# Secrets
+.env
+.env.local
+.env.*.local
+
+# PWA generated files
+public/sw.js
+public/workbox-*.js
+
+# OS
+.DS_Store
